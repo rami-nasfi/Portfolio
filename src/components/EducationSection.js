@@ -18,7 +18,7 @@ function EducationSection() {
         <div className="education-item">
           <div>
             <div>
-              <img src="https://isetsf.rnu.tn/useruploads/files/logo_face_book.jpg" alt="" />
+              <img src={`${process.env.PUBLIC_URL}/images/iset-sfax.png`} alt="ISET Sfax logo" />
             </div>
             <div>
               <h4 className="speciality">Professional Master's in Information Systems and Network Development, first year only (Remote)</h4>
@@ -30,11 +30,11 @@ function EducationSection() {
         <div className="education-item">
           <div>
             <div>
-              <img src="https://isggb.rnu.tn/files/Partenaire/isg.png" alt="" />
+              <img src={`${process.env.PUBLIC_URL}/images/isg-gabes.png`} alt="ISG Gabes logo" />
             </div>
             <div>
               <h4 className="speciality">Bachelor's Degree in Applied Computer Science for Management</h4>
-              <h5 className="university">Higher Institute of Management of Gabes</h5>
+              <h5 className="university">Higher Institute of Management of Gabes (ISG Gabes)</h5>
               <h5 className="period">September 2010 - June 2015</h5>
             </div>
           </div>
