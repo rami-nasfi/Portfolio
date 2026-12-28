@@ -335,3 +335,45 @@ section {
     width: 90% !important;
   }
 }
+
+/* Project screenshots and company logos */
+.project-images {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.project-images img {
+  flex: 1 1 0;
+  min-width: 0;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid hsla(0, 0%, 83%, 0.6);
+  border-radius: 8px;
+}
+.projects > .project-featured {
+  grid-column: 1 / -1;
+}
+.company-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 110px;
+}
+.experiences-item .company-visual img {
+  width: 110px;
+  height: 110px;
+  margin: 0;
+  object-fit: contain;
+  border-radius: 8px;
+}
+.company-visual svg {
+  font-size: 64px;
+  color: #0d6efd;
+}
+@media (max-width: 768px) {
+  .project-images {
+    flex-direction: column;
+  }
+}

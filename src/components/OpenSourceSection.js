@@ -6,7 +6,11 @@ const projects = [
   {
     name: "Shoploper",
     description:
-      "Online store builder for people without coding skills. Manages several stores with their products, categories, orders and customers, with drag-and-drop theme customisation, image upload, JWT authentication and separate admin and staff access.",
+      "Online store builder for people without coding skills. Manages several stores with their products and categories, with a drag-and-drop editor for the store menu, image upload, JWT authentication and separate admin and staff access. Orders and customers are still in progress.",
+    images: [
+      { src: "shoploper-products.jpg", alt: "Shoploper product list with demo data" },
+      { src: "shoploper-theme.jpg", alt: "Shoploper store theme editor with demo data" },
+    ],
     stack: "React, Node.js, Express, MongoDB, Cloudinary",
     code: "https://github.com/rami-nasfi/Shoploper",
     live: "https://shoploper.onrender.com/",
@@ -14,12 +18,14 @@ const projects = [
   {
     name: "WinBet",
     description: "Practice project: a betting platform interface with an Express and MongoDB back end, using Redux Toolkit for state management.",
+    images: [{ src: "winbet.jpg", alt: "WinBet home page" }],
     stack: "React, Redux Toolkit, Tailwind CSS, Node.js, Express, MongoDB",
     code: "https://github.com/rami-nasfi/WinBet",
   },
   {
     name: "Portfolio",
     description: "This website, built with React and published on GitHub Pages.",
+    images: [{ src: "portfolio.jpg", alt: "Portfolio home page" }],
     stack: "React, Bootstrap",
     code: "https://github.com/rami-nasfi/Portfolio",
   },
@@ -38,7 +44,12 @@ function OpenSourceSection() {
         <h1 className="section-title">Projects</h1>
         <div className="projects">
           {projects.map((project) => (
-            <div key={project.name}>
+            <div key={project.name} className={project.images.length > 1 ? "project-featured" : ""}>
+              <div className="project-images">
+                {project.images.map((image) => (
+                  <img key={image.src} src={`${process.env.PUBLIC_URL}/images/${image.src}`} alt={image.alt} loading="lazy" />
+                ))}
+              </div>
               <h4 className="title d-flex gap-3">
                 <FaFolderTree />
                 {project.name}
