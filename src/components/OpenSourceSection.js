@@ -6,12 +6,12 @@ const projects = [
   {
     name: "Shoploper",
     description:
-      "Online store builder for people without coding skills. Manages several stores with their products, categories, customers and orders, with a dashboard, a drag-and-drop store menu, image upload, JWT authentication and separate admin and staff access. The API has automated tests.",
+      "Online store platform for African sellers. Customers order without an account and pay on delivery or by mobile money. Merchants manage several stores with products, stock, orders, offers, delivery areas and a team with separate rights. It also has visitor and sales statistics, and a design page with three themes and a live preview. The API has automated tests.",
     images: [
-      { src: "shoploper-dashboard.jpg", alt: "Shoploper dashboard with demo data" },
-      { src: "shoploper-products.jpg", alt: "Shoploper product list with demo data" },
+      { src: "shoploper-overview.jpg", alt: "Shoploper store overview with demo data" },
+      { src: "shoploper-shop.jpg", alt: "Product page of a Shoploper store with demo data" },
     ],
-    stack: "React, Node.js, Express, MongoDB, Cloudinary, Jest",
+    stack: "React, Sass, Node.js, Express, MongoDB, Cloudinary, Jest",
     code: "https://github.com/rami-nasfi/Shoploper",
     live: "https://shoploper.onrender.com/",
   },
