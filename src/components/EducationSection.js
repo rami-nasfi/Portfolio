@@ -5,7 +5,7 @@ import { FaFolderTree } from "react-icons/fa6";
 function EducationSection() {
   const [hasBeenInView, setHasBeenInView] = useState(false);
   const { ref, inView } = useInView({
-    threshold: 0.5,
+    threshold: 0.1,
     triggerOnce: true, // Ensure the observer only triggers once
   });
   if (inView && !hasBeenInView) {
