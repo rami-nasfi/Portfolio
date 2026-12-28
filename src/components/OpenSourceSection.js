@@ -1,87 +1,64 @@
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import { useInView } from "react-intersection-observer";
 import { FaCode, FaFolderTree, FaRocket } from "react-icons/fa6";
 
+const projects = [
+  {
+    name: "Shoploper",
+    description:
+      "Online store builder for people without coding skills. Manages several stores with their products, categories, orders and customers, with drag-and-drop theme customisation, image upload, JWT authentication and separate admin and staff access.",
+    stack: "React, Node.js, Express, MongoDB, Cloudinary",
+    code: "https://github.com/rami-nasfi/Shoploper",
+    live: "https://shoploper.onrender.com/",
+  },
+  {
+    name: "WinBet",
+    description: "Practice project: a betting platform interface with an Express and MongoDB back end, using Redux Toolkit for state management.",
+    stack: "React, Redux Toolkit, Tailwind CSS, Node.js, Express, MongoDB",
+    code: "https://github.com/rami-nasfi/WinBet",
+  },
+  {
+    name: "Portfolio",
+    description: "This website, built with React and published on GitHub Pages.",
+    stack: "React, Bootstrap",
+    code: "https://github.com/rami-nasfi/Portfolio",
+  },
+];
+
 function OpenSourceSection() {
-  const username = "rami-nasfi"; // Replace with the desired GitHub username
-  const [repos, setRepos] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(null);
   const [hasBeenInView, setHasBeenInView] = useState(false);
-  const { ref, inView } = useInView({
-    threshold: 0.5,
-    triggerOnce: true, // Ensure the observer only triggers once
-  });
+  const { ref, inView } = useInView({ threshold: 0.2, triggerOnce: true });
   if (inView && !hasBeenInView) {
     setHasBeenInView(true);
-  }
-
-  useEffect(() => {
-    const fetchRepos = async () => {
-      try {
-        const response = await fetch(`https://api.github.com/users/${username}/repos`);
-        if (!response.ok) {
-          throw new Error("Failed to fetch repositories");
-        }
-        const data = await response.json();
-        setRepos(data);
-      } catch (error) {
-        setError(error.message);
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    fetchRepos();
-  }, [username]);
-
-  if (loading) {
-    return <p>Loading...</p>;
-  }
-
-  if (error) {
-    return <p>Error: {error}</p>;
   }
 
   return (
     <section ref={ref} className={`openSource d-flex flex-row ${hasBeenInView ? "active" : ""}`} id="openSource">
       <div className="text">
-        <h1 className="section-title">Open Source Projects</h1>
+        <h1 className="section-title">Projects</h1>
         <div className="projects">
-          {repos
-            .filter((repo) => repo.language !== null)
-            .sort((a, b) => new Date(b.created_at) - new Date(a.created_at))
-            .map((repo) => (
-              <div key={repo.id}>
-                <h4 className="title d-flex gap-3">
-                  <FaFolderTree />
-                  {repo.name}
-                </h4>
-                <p className="description">{repo.description}</p>
-                <div className="details">
-                  <div className="right">
-                    <span className="d-flex align-items-center">
-                      <span className={`cercle ${repo.language}`}></span>
-                      {repo.language}
-                    </span>
-                    <span>{(repo.size / 1024).toFixed(2)} MB</span>
-                  </div>
-                  <div className="left">
-                    <a href={repo.html_url} target="_blank" rel="noopener noreferrer">
-                      <FaCode />
-                    </a>
-                    <a href={repo.homepage} target="_blank" rel="noopener noreferrer">
-                      <FaRocket />
-                    </a>
-                  </div>
-                </div>
+          {projects.map((project) => (
+            <div key={project.name}>
+              <h4 className="title d-flex gap-3">
+                <FaFolderTree />
+                {project.name}
+              </h4>
+              <p className="description">{project.description}</p>
+              <p className="description">
+                <strong>{project.stack}</strong>
+              </p>
+              <div className="d-flex gap-2">
+                {project.live && (
+                  <a className="btn btn-primary btn-sm" href={project.live} target="_blank" rel="noopener noreferrer">
+                    <FaRocket /> Live app
+                  </a>
+                )}
+                <a className="btn btn-outline-primary btn-sm" href={project.code} target="_blank" rel="noopener noreferrer">
+                  <FaCode /> Code
+                </a>
               </div>
-            ))}
-        </div>
-        <div className="text-center">
-          <a className="btn btn-primary" role="button" target="_blank" rel="noopener noreferrer">
-            More Projects...
-          </a>
+            </div>
+          ))}
         </div>
       </div>
     </section>

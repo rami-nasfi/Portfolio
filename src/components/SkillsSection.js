@@ -38,7 +38,7 @@ function SkillsSection() {
       </div>
       <div className="text">
         <h1 className="section-title">What I do</h1>
-        <p>CRAZY FULL STACK DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK</p>
+        <p>FULL-STACK WEB DEVELOPMENT WITH REACT AND NODE.JS</p>
         <ul className="skills-icons">
           <li href="" className="icons">
             <FaHtml5 />
@@ -96,8 +96,7 @@ function SkillsSection() {
           </p>
           <p>
             <img alt="⚡" draggable="false" src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/26a1.png" />
-            Experienced in SQL and NoSQL database. I deliver high-quality solutions tailored to user and business needs. Let’s create something great
-            together!
+            I mainly work with MongoDB and know the basics of SQL. I also bring experience managing a clothing store and a team of 10.
           </p>
         </div>
       </div>

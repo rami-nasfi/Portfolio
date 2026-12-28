@@ -24,9 +24,7 @@ function HomeSection() {
           </span>
         </h1>
         <p>
-          A passionate Full Stack Developer 🚀 with experience in JavaScript, React.js, Node.js, and other frameworks. Self-studied in Java, Spring
-          Boot, Angular, and with a solid foundation in C++ basics. Always eager to learn and build efficient, scalable, and high-quality
-          applications.
+          Junior full-stack developer building web applications with React, Node.js, Express and MongoDB. Also familiar with Angular, Java and Spring Boot. Open to relocating to Luxembourg.
         </p>
         <div>
           <a href="https://github.com/rami-nasfi/" className="icons github">

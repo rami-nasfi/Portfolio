@@ -46,6 +46,16 @@ function Nav() {
                 </a>
               </li>
               <li
+                className={`m-2 p-2 ${activeSection === "openSource" ? "active" : ""}`}
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+                onClick={() => handleSetActive("openSource")}
+              >
+                <a href="#openSource" className="text-decoration-none">
+                  Projects
+                </a>
+              </li>
+              <li
                 className={`m-2 p-2 ${activeSection === "experiences" ? "active" : ""}`}
                 data-bs-dismiss="offcanvas"
                 aria-label="Close"
@@ -63,16 +73,6 @@ function Nav() {
               >
                 <a href="#achievements" className="text-decoration-none">
                   Achievements
-                </a>
-              </li>
-              <li
-                className={`m-2 p-2 ${activeSection === "openSource" ? "active" : ""}`}
-                data-bs-dismiss="offcanvas"
-                aria-label="Close"
-                onClick={() => handleSetActive("openSource")}
-              >
-                <a href="#openSource" className="text-decoration-none">
-                  Open Source
                 </a>
               </li>
 

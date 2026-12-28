@@ -3,8 +3,6 @@ import { useInView } from "react-intersection-observer";
 import { FaFolderTree } from "react-icons/fa6";
 
 function EducationSection() {
-  const username = "rami-nasfi"; // Replace with the desired GitHub username
-  const token = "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"; // Replace with your personal access token, or leave it empty
   const [hasBeenInView, setHasBeenInView] = useState(false);
   const { ref, inView } = useInView({
     threshold: 0.5,
@@ -23,9 +21,9 @@ function EducationSection() {
               <img src="https://isetsf.rnu.tn/useruploads/files/logo_face_book.jpg" alt="" />
             </div>
             <div>
-              <h4 className="speciality">Master's Degree in Information Systems and Network Development (Remote)</h4>
+              <h4 className="speciality">Professional Master's in Information Systems and Network Development, first year only (Remote)</h4>
               <h5 className="university">Higher Institute of Technological Studies of Sfax (ISET Sfax)</h5>
-              <h5 className="period">September 2024 - Present</h5>
+              <h5 className="period">2024</h5>
             </div>
           </div>
         </div>

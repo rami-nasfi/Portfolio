@@ -8,7 +8,6 @@ import "bootstrap/dist/js/bootstrap.bundle.min.js";
 import Nav from "./components/Nav";
 import HomeSection from "./components/HomeSection";
 import SkillsSection from "./components/SkillsSection";
-import ProficiencySection from "./components/ProficiencySection";
 import AchievementsSection from "./components/AchievementsSection";
 import OpenSourceSection from "./components/OpenSourceSection";
 import EducationSection from "./components/EducationSection";
@@ -27,11 +26,10 @@ function App() {
       <div className="section">
         <HomeSection />
         <SkillsSection />
+        <OpenSourceSection />
         <ExperiencesSection />
-        <ProficiencySection />
         <EducationSection />
         <AchievementsSection />
-        <OpenSourceSection />
         <ContactSection />
       </div>
       <Footer />
