@@ -24,7 +24,7 @@ function HomeSection() {
           </span>
         </h1>
         <p>
-          Junior full-stack developer building web applications with React, Node.js, Express and MongoDB. Also familiar with Angular, Java and Spring Boot. Open to relocating to Luxembourg.
+          Junior full-stack developer building web applications with React, Node.js, Express and MongoDB. Also familiar with Angular, Java and Spring Boot. Now fully focused on starting my career as a developer: open to a junior position, an internship or a programme combining work and study, in Luxembourg.
         </p>
         <div>
           <a href="https://github.com/rami-nasfi/" className="icons github">
