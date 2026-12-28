@@ -6,12 +6,12 @@ const projects = [
   {
     name: "Shoploper",
     description:
-      "Online store builder for people without coding skills. Manages several stores with their products and categories, with a drag-and-drop editor for the store menu, image upload, JWT authentication and separate admin and staff access. Orders and customers are still in progress.",
+      "Online store builder for people without coding skills. Manages several stores with their products, categories, customers and orders, with a dashboard, a drag-and-drop store menu, image upload, JWT authentication and separate admin and staff access. The API has automated tests.",
     images: [
+      { src: "shoploper-dashboard.jpg", alt: "Shoploper dashboard with demo data" },
       { src: "shoploper-products.jpg", alt: "Shoploper product list with demo data" },
-      { src: "shoploper-theme.jpg", alt: "Shoploper store theme editor with demo data" },
     ],
-    stack: "React, Node.js, Express, MongoDB, Cloudinary",
+    stack: "React, Node.js, Express, MongoDB, Cloudinary, Jest",
     code: "https://github.com/rami-nasfi/Shoploper",
     live: "https://shoploper.onrender.com/",
   },
@@ -54,6 +54,7 @@ function OpenSourceSection() {
                 <FaFolderTree />
                 {project.name}
               </h4>
+              {project.live && <small className="text-body-secondary mb-2">Screenshots with demo data</small>}
               <p className="description">{project.description}</p>
               <p className="description">
                 <strong>{project.stack}</strong>
