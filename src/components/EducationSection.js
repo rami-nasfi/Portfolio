@@ -21,9 +21,21 @@ function EducationSection() {
               <img src={`${process.env.PUBLIC_URL}/images/iset-sfax.png`} alt="ISET Sfax logo" />
             </div>
             <div>
-              <h4 className="speciality">Professional Master's in Information Systems and Network Development, first year only (Remote)</h4>
+              <h4 className="speciality">Master's, first year only, Information Systems and Network Development</h4>
               <h5 className="university">Higher Institute of Technological Studies of Sfax (ISET Sfax)</h5>
-              <h5 className="period">2024</h5>
+              <h5 className="period">2024 – 2025</h5>
+            </div>
+          </div>
+        </div>
+        <div className="education-item">
+          <div>
+            <div>
+              <FaFolderTree aria-hidden="true" size={60} style={{ width: 100 }} />
+            </div>
+            <div>
+              <h4 className="speciality">First year of Computer Science Engineering</h4>
+              <h5 className="university">ESSAT private school, Gabes</h5>
+              <h5 className="period">2016 – 2017</h5>
             </div>
           </div>
         </div>
@@ -35,7 +47,7 @@ function EducationSection() {
             <div>
               <h4 className="speciality">Bachelor's Degree in Applied Computer Science for Management</h4>
               <h5 className="university">Higher Institute of Management of Gabes (ISG Gabes)</h5>
-              <h5 className="period">September 2010 - June 2015</h5>
+              <h5 className="period">2010 – 2015</h5>
             </div>
           </div>
         </div>
@@ -45,9 +57,9 @@ function EducationSection() {
               <img src="https://www.ecoles.com.tn/sites/default/files/ecole-secondaire/logo/logo_%20abou_elkassem_echebbi.jpg" alt="" />
             </div>
             <div>
-              <h4 className="speciality">High School Diploma, Technical Sciences Section, Main Session</h4>
+              <h4 className="speciality">High School Diploma, Technical Sciences</h4>
               <h5 className="university">Chebbi Secondary School</h5>
-              <h5 className="period">September 2006 - June 2010</h5>
+              <h5 className="period">2006 – 2010</h5>
             </div>
           </div>
         </div>
