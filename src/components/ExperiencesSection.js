@@ -1,8 +1,9 @@
 import React, { useState } from "react";
 import { useInView } from "react-intersection-observer";
-import { FaBullhorn, FaShirt } from "react-icons/fa6";
+import { FaBuilding, FaBullhorn, FaShirt } from "react-icons/fa6";
 
 const experiences = [
+  { title: "Customer Service", place: "Libici Construction, Abidjan", period: "2025 – Present", Icon: FaBuilding },
   {
     title: "Store Manager, clothing retail",
     place: "Rosace, Sousse",
